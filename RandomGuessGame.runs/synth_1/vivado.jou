@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Thu Feb  6 16:42:54 2025
+# Process ID: 31052
+# Current directory: D:/projects presentations/vivado_projects/RandomGuessGame/RandomGuessGame.runs/synth_1
+# Command line: vivado.exe -log Number_Guesser.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Number_Guesser.tcl
+# Log file: D:/projects presentations/vivado_projects/RandomGuessGame/RandomGuessGame.runs/synth_1/Number_Guesser.vds
+# Journal file: D:/projects presentations/vivado_projects/RandomGuessGame/RandomGuessGame.runs/synth_1\vivado.jou
+# Running On        :UNKNOWN
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :22631
+# Processor Detail  :AMD Ryzen 9 5900HX with Radeon Graphics        
+# CPU Frequency     :3294 MHz
+# CPU Physical cores:8
+# CPU Logical cores :16
+# Host memory       :16540 MB
+# Swap memory       :9663 MB
+# Total Virtual     :26204 MB
+# Available Virtual :10016 MB
+#-----------------------------------------------------------
+source Number_Guesser.tcl -notrace

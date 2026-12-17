@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "Number_Guesser_behav" "xil_defaultlib.Number_Guesser" -log "elaborate.log" 

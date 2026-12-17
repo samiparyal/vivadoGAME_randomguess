@@ -1,0 +1,8 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/projects presentations/vivado_projects/RandomGuessGame/RandomGuessGame.srcs/sources_1/new/Random_Generator.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Random_Generator'
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/projects presentations/vivado_projects/RandomGuessGame/RandomGuessGame.srcs/sources_1/new/Seven_Segment_Decoder.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Seven_Segment_Decoder'
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/projects presentations/vivado_projects/RandomGuessGame/RandomGuessGame.srcs/sources_1/new/Number_Guesser.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Number_Guesser'
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/projects presentations/vivado_projects/RandomGuessGame/RandomGuessGame.srcs/sim_1/new/Number_Guesser_tb.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'Number_Guesser_tb'

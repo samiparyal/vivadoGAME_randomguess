@@ -1,0 +1,8 @@
+0.7
+2020.2
+May 22 2024
+19:03:11
+D:/projects presentations/vivado_projects/RandomGuessGame/RandomGuessGame.srcs/sim_1/new/Number_Guesser_tb.vhd,1738832668,vhdl,,,,number_guesser_tb,,,,,,,,
+D:/projects presentations/vivado_projects/RandomGuessGame/RandomGuessGame.srcs/sources_1/new/Number_Guesser.vhd,1738832405,vhdl,D:/projects presentations/vivado_projects/RandomGuessGame/RandomGuessGame.srcs/sim_1/new/Number_Guesser_tb.vhd,,,number_guesser,,,,,,,,
+D:/projects presentations/vivado_projects/RandomGuessGame/RandomGuessGame.srcs/sources_1/new/Random_Generator.vhd,1738834796,vhdl,D:/projects presentations/vivado_projects/RandomGuessGame/RandomGuessGame.srcs/sources_1/new/Number_Guesser.vhd,,,random_generator,,,,,,,,
+D:/projects presentations/vivado_projects/RandomGuessGame/RandomGuessGame.srcs/sources_1/new/Seven_Segment_Decoder.vhd,1738836389,vhdl,D:/projects presentations/vivado_projects/RandomGuessGame/RandomGuessGame.srcs/sources_1/new/Number_Guesser.vhd,,,seven_segment_decoder,,,,,,,,

@@ -1,0 +1,9 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../RandomGuessGame.srcs/sources_1/new/Random_Generator.vhd" \
+"../../../../RandomGuessGame.srcs/sources_1/new/Seven_Segment_Decoder.vhd" \
+"../../../../RandomGuessGame.srcs/sources_1/new/Number_Guesser.vhd" \
+"../../../../RandomGuessGame.srcs/sim_1/new/Number_Guesser_tb.vhd" \
+
+# Do not sort compile order
+nosort
